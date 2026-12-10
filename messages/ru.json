@@ -3,5 +3,16 @@
     "name": "Ирина Ковалёва",
     "title": "Frontend разработчик",
     "openInNewTab": "(откроется в новой вкладке)"
+  },
+  "Header": {
+    "languages": "Языки",
+    "navLabel": "Разделы",
+    "nav": {
+      "skills": "Навыки",
+      "about": "Обо мне",
+      "experience": "Опыт",
+      "education": "Образование",
+      "contact": "Контакты"
+    }
   }
 }

@@ -1,0 +1,65 @@
+.header {
+  background-color: var(--color-header);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+}
+
+.headerContent {
+  padding-block: var(--space-3);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  color: inherit;
+  text-decoration: none;
+}
+
+.logoName {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading-sm-size);
+  line-height: var(--text-heading-sm-leading);
+  font-weight: var(--text-heading-sm-weight);
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  white-space: nowrap;
+  clip-path: inset(50%);
+
+  /* --bp-md */
+  @media (width >= 860px) {
+    position: static;
+    overflow: visible;
+    width: auto;
+    height: auto;
+    margin: 0;
+    white-space: normal;
+    clip-path: none;
+  }
+}
+
+.nav {
+  display: none;
+
+  /* --bp-md */
+  @media (width >= 860px) {
+    display: block;
+  }
+}
+
+.navLink {
+  text-decoration: none;
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-body-sm-size);
+  line-height: var(--text-body-sm-leading);
+  font-weight: var(--text-body-sm-weight);
+
+  &:hover {
+    color: var(--color-teal);
+  }
+}

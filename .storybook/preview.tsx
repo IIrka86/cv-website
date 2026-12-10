@@ -2,10 +2,16 @@ import type { Preview } from '@storybook/nextjs-vite';
 import '@/styles/globals.css';
 import { fontVariables } from '@/styles/tokens/fonts';
 import { withThemeByDataAttribute } from '@storybook/addon-themes';
-import { NextIntlClientProvider } from 'next-intl';
-import messages from '../messages/en.json';
+import { type Locale, NextIntlClientProvider } from 'next-intl';
+import { routing } from '@/i18n/routing';
+import { LOCALE_ENDONYM } from '@/i18n/locales';
+import en from '../messages/en.json';
+import ru from '../messages/ru.json';
+import pl from '../messages/pl.json';
 
 document.documentElement.classList.add(...fontVariables);
+
+const MESSAGES: Record<Locale, typeof en> = { en, ru, pl };
 
 const preview: Preview = {
   parameters: {
@@ -18,12 +24,33 @@ const preview: Preview = {
       disable: true,
     },
   },
+  globalTypes: {
+    locale: {
+      description: 'Locale',
+      toolbar: {
+        title: 'Locale',
+        icon: 'globe',
+        items: routing.locales.map((locale) => ({
+          value: locale,
+          title: LOCALE_ENDONYM[locale],
+        })),
+        dynamicTitle: true,
+      },
+    },
+  },
+  initialGlobals: {
+    locale: routing.defaultLocale,
+  },
   decorators: [
-    (Story) => (
-      <NextIntlClientProvider locale="en" messages={messages}>
-        <Story />
-      </NextIntlClientProvider>
-    ),
+    (Story, context) => {
+      const locale = context.globals.locale as Locale;
+      document.documentElement.lang = locale;
+      return (
+        <NextIntlClientProvider locale={locale} messages={MESSAGES[locale]}>
+          <Story />
+        </NextIntlClientProvider>
+      );
+    },
     withThemeByDataAttribute({
       themes: {
         light: 'light',

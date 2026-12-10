@@ -41,6 +41,13 @@
   /* Selected SegmentedControl option; its text is --color-on-accent */
   --color-segment-active: var(--navy-930);
 
+  /* Logo mark: navy in the light theme, teal in the dark one.
+     The 'light' version (white tile) is for coloured backgrounds, both themes */
+  --color-logo-bg: var(--navy-930);
+  --color-logo-fg: var(--teal-260);
+  --color-logo-light-bg: var(--white);
+  --color-logo-light-fg: var(--slate-950);
+
   /* Project monogram tiles */
   --color-tile-start: var(--teal-120);
   --color-tile-end: var(--blue-160);
@@ -138,6 +145,10 @@
   --color-chip-text: var(--teal-260);
   --color-row-hover: color-mix(in srgb, var(--teal-370) 8%, transparent);
   --color-segment-active: var(--color-teal);
+
+  /* Logo mark */
+  --color-logo-bg: var(--teal-310);
+  --color-logo-fg: var(--slate-960);
 
   /* Project monogram tiles */
   --color-tile-start: var(--teal-810);

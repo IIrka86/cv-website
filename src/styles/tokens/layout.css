@@ -42,6 +42,9 @@
   --monogram-size-lg: 3.5rem;
   --monogram-font-size-lg: 1.0625rem;
 
+  /* Logo mark (square) */
+  --logo-size: 2.5rem;
+
   /* How far a pressed button sinks */
   --press-offset: 1px;
   --lift-offset: 4px;

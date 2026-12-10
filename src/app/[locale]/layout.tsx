@@ -4,6 +4,7 @@ import { fontVariables } from '@/styles/tokens/fonts';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { routing } from '@/i18n/routing';
+import { Header } from '@/components/sections/Header';
 
 // Placeholder, the same for every locale: per-locale title and description
 // come with generateMetadata in T3.6
@@ -30,8 +31,9 @@ export default async function RootLayout({
     <html lang={locale} className={fontVariables.join(' ')}>
       <body>
         <NextIntlClientProvider>
-          {/* The header (T3.5) and footer will sit next to <main> */}
+          <Header />
           <main>{children}</main>
+          {/* The footer will sit next to <main> */}
         </NextIntlClientProvider>
       </body>
     </html>
