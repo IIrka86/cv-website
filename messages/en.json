@@ -14,5 +14,10 @@
       "education": "Education",
       "contact": "Contact"
     }
+  },
+  "Metadata": {
+    "title": "{name} · {role}",
+    "titleTemplate": "%s · {name}",
+    "description": "Iryna Kavaliova, frontend developer: work experience, projects, skills, education and contacts."
   }
 }
