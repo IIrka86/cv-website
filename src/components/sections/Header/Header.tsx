@@ -36,10 +36,10 @@ export const Header: FC<HeaderProps> = ({ className, ...rest }) => {
     <header className={clsx(styles.header, className)} {...rest}>
       <Container>
         <Cluster justify="between" className={styles.headerContent}>
-          <Cluster gap={4}>
+          <Link href="/" className={styles.brand}>
             <Logo />
             <span className={styles.logoName}>{tCommon('name')}</span>
-          </Cluster>
+          </Link>
           <nav className={styles.nav} aria-label={t('navLabel')}>
             <Cluster as={'ul'} gap={6}>
               {SECTION_IDS.map((id) => (
