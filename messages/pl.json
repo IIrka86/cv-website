@@ -14,5 +14,10 @@
       "education": "Wykształcenie",
       "contact": "Kontakt"
     }
+  },
+  "Metadata": {
+    "title": "{name} · {role}",
+    "titleTemplate": "%s · {name}",
+    "description": "Iryna Kavaliova, frontend developerka: doświadczenie zawodowe, projekty, umiejętności, wykształcenie i kontakt."
   }
 }

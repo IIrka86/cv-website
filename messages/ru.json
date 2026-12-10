@@ -14,5 +14,10 @@
       "education": "Образование",
       "contact": "Контакты"
     }
+  },
+  "Metadata": {
+    "title": "{name} · {role}",
+    "titleTemplate": "%s · {name}",
+    "description": "Ирина Ковалёва, frontend-разработчик: опыт работы, проекты, навыки, образование и контакты."
   }
 }
