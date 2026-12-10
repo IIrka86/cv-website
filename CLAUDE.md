@@ -19,6 +19,13 @@ Layers: theme tokens → ui kit → sections → pages. A layer only imports fro
 - `src/content` — CV data, typed by `src/types`
 - `src/i18n` — next-intl config (infrastructure, not a layer); the UI kit may import `@/i18n/navigation` for the locale-aware `Link`
 
+Constants live next to what they describe, never in a shared `constants/` folder:
+
+1. Used by one component → inside its file (`BUTTON_VARIANTS`)
+2. Shared within a layer → in that layer's folder (section ids in `src/components/sections`)
+3. Part of a domain → in the domain folder (locales in `src/i18n`, tokens in `src/styles/tokens`)
+4. No domain fits → `src/lib`; many of these mean a domain is missing
+
 ## Conventions
 
 - Server Components by default; `'use client'` only for state or event handlers

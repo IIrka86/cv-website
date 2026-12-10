@@ -1,0 +1,39 @@
+/* One class per value in src/styles/flex.ts: JUSTIFY_VALUES and ALIGN_VALUES */
+
+/* justify-content: placement along the main axis */
+.justify-start {
+  justify-content: start;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+/* align-items: placement along the cross axis */
+.align-start {
+  align-items: start;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-end {
+  align-items: end;
+}
+
+.align-stretch {
+  align-items: stretch;
+}
+
+.align-baseline {
+  align-items: baseline;
+}

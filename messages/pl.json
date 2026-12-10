@@ -3,5 +3,16 @@
     "name": "Iryna Kavaliova",
     "title": "Frontend developer",
     "openInNewTab": "(otwiera się w nowej karcie)"
+  },
+  "Header": {
+    "languages": "Języki",
+    "navLabel": "Sekcje",
+    "nav": {
+      "skills": "Umiejętności",
+      "about": "O mnie",
+      "experience": "Doświadczenie",
+      "education": "Wykształcenie",
+      "contact": "Kontakt"
+    }
   }
 }

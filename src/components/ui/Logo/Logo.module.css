@@ -1,0 +1,25 @@
+.logo {
+  display: block;
+  flex-shrink: 0;
+  width: var(--logo-size);
+  height: var(--logo-size);
+}
+
+/* One class per value in LOGO_VARIANTS: each sets the two local colours */
+.default {
+  --logo-bg: var(--color-logo-bg);
+  --logo-fg: var(--color-logo-fg);
+}
+
+.light {
+  --logo-bg: var(--color-logo-light-bg);
+  --logo-fg: var(--color-logo-light-fg);
+}
+
+.tile {
+  fill: var(--logo-bg);
+}
+
+.mark {
+  fill: var(--logo-fg);
+}

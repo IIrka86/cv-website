@@ -3,5 +3,16 @@
     "name": "Iryna Kavaliova",
     "title": "Frontend developer",
     "openInNewTab": "(opens in a new tab)"
+  },
+  "Header": {
+    "languages": "Languages",
+    "navLabel": "Sections",
+    "nav": {
+      "skills": "Skills",
+      "about": "About",
+      "experience": "Experience",
+      "education": "Education",
+      "contact": "Contact"
+    }
   }
 }

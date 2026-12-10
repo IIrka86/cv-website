@@ -1,13 +1,17 @@
 import React, { FC } from 'react';
 import { clsx } from 'clsx';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import styles from './SegmentedControl.module.css';
+import { VisuallyHidden } from '@/components/ui/VisuallyHidden';
+import type { Locale } from 'next-intl';
 
 export interface SegmentedOption {
   value: string;
   label: string;
   href: string;
+  locale?: Locale;
   lang?: string;
+  srLabel?: string;
 }
 
 export interface SegmentedControlProps extends Omit<
@@ -40,8 +44,10 @@ export const SegmentedControl: FC<SegmentedControlProps> = ({
           lang={option.lang}
           aria-current={option.value === value ? 'page' : undefined}
           className={styles.option}
+          locale={option.locale}
         >
           {option.label}
+          {option.srLabel && <VisuallyHidden>{option.srLabel}</VisuallyHidden>}
         </Link>
       ))}
     </nav>
