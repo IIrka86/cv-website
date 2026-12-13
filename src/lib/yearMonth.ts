@@ -29,12 +29,18 @@ export function toMonthIndex(value: string): number | null {
   return Number(year) * MONTHS_PER_YEAR + Number(month) - 1;
 }
 
+/** Year and zero-based month of a month index, as Date.UTC expects them */
+function splitMonthIndex(index: number): { year: number; monthIndex: number } {
+  return {
+    year: Math.floor(index / MONTHS_PER_YEAR),
+    monthIndex: index % MONTHS_PER_YEAR,
+  };
+}
+
 /** The reverse of toMonthIndex */
 export function fromMonthIndex(index: number): YearMonth {
-  const year = Math.floor(index / MONTHS_PER_YEAR);
-  const month = (index % MONTHS_PER_YEAR) + 1;
-
-  return `${year}-${String(month).padStart(2, '0')}` as YearMonth;
+  const { year, monthIndex } = splitMonthIndex(index);
+  return `${year}-${String(monthIndex + 1).padStart(2, '0')}` as YearMonth;
 }
 
 /**
@@ -124,10 +130,8 @@ export function formatYearMonth(
     return null;
   }
 
-  const moment = Date.UTC(
-    Math.floor(index / MONTHS_PER_YEAR),
-    index % MONTHS_PER_YEAR,
-  );
+  const { year, monthIndex } = splitMonthIndex(index);
+  const moment = Date.UTC(year, monthIndex);
 
   return new Intl.DateTimeFormat(locale, {
     month,
