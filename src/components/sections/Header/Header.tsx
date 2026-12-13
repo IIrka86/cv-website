@@ -14,7 +14,10 @@ import { routing } from '@/i18n/routing';
 import { Link } from '@/i18n/navigation';
 import { SECTION_IDS } from '@/components/sections/sectionIds';
 
-export type HeaderProps = React.ComponentPropsWithoutRef<'header'>;
+export interface HeaderProps extends React.ComponentPropsWithoutRef<'header'> {
+  /** Already in the page language */
+  name: string;
+}
 
 export const localeOptions: SegmentedOption[] = routing.locales.map(
   (locale) => ({
@@ -27,10 +30,9 @@ export const localeOptions: SegmentedOption[] = routing.locales.map(
   }),
 );
 
-export const Header: FC<HeaderProps> = ({ className, ...rest }) => {
+export const Header: FC<HeaderProps> = ({ name, className, ...rest }) => {
   const locale = useLocale();
   const t = useTranslations('Header');
-  const tCommon = useTranslations('Common');
 
   return (
     <header className={clsx(styles.header, className)} {...rest}>
@@ -38,7 +40,7 @@ export const Header: FC<HeaderProps> = ({ className, ...rest }) => {
         <Cluster justify="between" className={styles.headerContent}>
           <Link href="/" className={styles.brand}>
             <Logo />
-            <span className={styles.logoName}>{tCommon('name')}</span>
+            <span className={styles.logoName}>{name}</span>
           </Link>
           <nav className={styles.nav} aria-label={t('navLabel')}>
             <Cluster as={'ul'} gap={6}>
