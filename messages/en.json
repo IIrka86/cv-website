@@ -1,7 +1,5 @@
 {
   "Common": {
-    "name": "Iryna Kavaliova",
-    "title": "Frontend developer",
     "openInNewTab": "(opens in a new tab)"
   },
   "Header": {
@@ -18,6 +16,6 @@
   "Metadata": {
     "title": "{name} · {role}",
     "titleTemplate": "%s · {name}",
-    "description": "Iryna Kavaliova, frontend developer: work experience, projects, skills, education and contacts."
+    "description": "{name}, {role}: work experience, projects, skills, education and contacts."
   }
 }
