@@ -26,6 +26,7 @@ export const Hero = async () => {
   const city = profile.location.city[locale];
 
   const years = getExperienceYears(profile.careerStart, getYearMonthNow());
+  const visibleLanguages = languages.filter((language) => language.visible);
 
   return (
     <Section tone="hero" className={styles.heroSection} padding={'none'}>
@@ -46,19 +47,15 @@ export const Hero = async () => {
           <Typography as="h1" variant={'display-xl'}>
             {name}
           </Typography>
-          <Typography as="p" variant={'heading-lg'} className={styles.title}>
+          <Typography variant={'heading-lg'} className={styles.title}>
             {title}
           </Typography>
           <Typography variant={'mono-sm'} tone={'muted'}>
             {profile.heroSkills.join(' · ')}
           </Typography>
         </Stack>
-        <Typography
-          className={styles.aboutText}
-          variant={'body'}
-          tone={'secondary'}
-        >
-          {t('about')}
+        <Typography className={styles.aboutText} tone={'secondary'}>
+          {profile.description[locale]}
         </Typography>
         <Cluster gap={3}>
           <ButtonLink href="/#contact" icon={'arrow-right'}>
@@ -69,15 +66,19 @@ export const Hero = async () => {
           </Button>
         </Cluster>
         <Cluster gap={10} className={styles.bottomStat}>
-          <Stack gap={3}>
-            <Typography variant={'stat'}>{years}</Typography>
-            <Typography variant={'caption'} tone={'muted'}>
-              {t('yearsInFront')}
-            </Typography>
-          </Stack>
+          {years !== null && (
+            <Stack gap={3}>
+              <Typography variant={'stat'}>{years}</Typography>
+              <Typography variant={'caption'} tone={'muted'}>
+                {t('yearsInFront', { count: years })}
+              </Typography>
+            </Stack>
+          )}
           <Stack gap={3}>
             <Typography variant={'stat'}>
-              {languages.map((l) => l.code.toUpperCase()).join(' · ')}
+              {visibleLanguages
+                .map((language) => language.code.toUpperCase())
+                .join(' · ')}
             </Typography>
             <Typography variant={'caption'} tone={'muted'}>
               {t('languages')}
@@ -90,7 +91,7 @@ export const Hero = async () => {
           preload
           className={styles.image}
           src={portrait}
-          alt={t('portrait')}
+          alt={t('portrait', { name })}
           sizes="(width >= 860px) 50vw, 100vw"
         />
       </Cluster>

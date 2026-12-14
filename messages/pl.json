@@ -19,13 +19,12 @@
     "description": "{name}, {role}: doświadczenie zawodowe, projekty, umiejętności, wykształcenie i kontakt."
   },
   "Hero": {
-    "badgeText": "Otwarta na nowe role — dostępna od zaraz",
+    "badgeText": "Otwarta na propozycje",
     "greeting": "// Cześć, jestem",
-    "about": "Tworzę szybkie, łatwe w utrzymaniu interfejsy dla złożonych produktów — od dashboardów czasu rzeczywistego po interaktywne konfiguratory 2D na canvasie.",
     "getInTouch": "Skontaktuj się",
     "download": "Pobierz",
-    "yearsInFront": "lat we frontendzie",
+    "yearsInFront": "{count, plural, one {rok we frontendzie} few {lata we frontendzie} many {lat we frontendzie} other {roku we frontendzie}}",
     "languages": "języki",
-    "portrait": "Portret"
+    "portrait": "Zdjęcie: {name}"
   }
 }
