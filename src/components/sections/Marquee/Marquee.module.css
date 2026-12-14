@@ -42,6 +42,14 @@
 
 @media (prefers-reduced-motion: reduce) {
   .list {
+    flex: 1;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-inline: var(--container-padding-inline);
     animation: none;
+  }
+
+  .list[aria-hidden] {
+    display: none;
   }
 }
