@@ -17,5 +17,14 @@
     "title": "{name} · {role}",
     "titleTemplate": "%s · {name}",
     "description": "{name}, {role}: doświadczenie zawodowe, projekty, umiejętności, wykształcenie i kontakt."
+  },
+  "Hero": {
+    "badgeText": "Otwarta na nowe role — dostępna od zaraz",
+    "greeting": "// Cześć, jestem",
+    "about": "Tworzę szybkie, łatwe w utrzymaniu interfejsy dla złożonych produktów — od dashboardów czasu rzeczywistego po interaktywne konfiguratory 2D na canvasie.",
+    "getInTouch": "Skontaktuj się",
+    "download": "Pobierz",
+    "yearsInFront": "lat we frontendzie",
+    "languages": "języki"
   }
 }

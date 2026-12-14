@@ -22,7 +22,7 @@ export const profile: Profile = {
     countryCode: 'PL',
     city: { en: 'Warsaw', ru: 'Варшава', pl: 'Warszawa' },
   },
-  heroSkills: ['React', 'TypeScript', 'Next.js', 'Node.js', 'Java', 'DevOps'],
+  heroSkills: ['React', 'TypeScript', 'Next.js', 'Node.js', 'Java'],
   marqueeSkills: [
     'React',
     'TypeScript',

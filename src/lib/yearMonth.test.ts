@@ -1,4 +1,12 @@
-import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import {
+  afterAll,
+  afterEach,
+  beforeAll,
+  describe,
+  expect,
+  it,
+  vi,
+} from 'vitest';
 import type { YearMonth } from '@/types/date';
 import {
   addMonths,
@@ -7,6 +15,7 @@ import {
   fromMonthIndex,
   getDuration,
   getExperienceYears,
+  getYearMonthNow,
   toMonthIndex,
   toYearMonth,
 } from './yearMonth';
@@ -52,6 +61,19 @@ describe('toYearMonth', () => {
     { date: new Date(Date.UTC(2025, 11, 31, 23, 59)), expected: '2025-12' },
   ])('$date → $expected', ({ date, expected }) => {
     expect(toYearMonth(date)).toBe(expected);
+  });
+});
+
+describe('getYearMonthNow', () => {
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  it('reads the current month from the clock', () => {
+    vi.useFakeTimers();
+    vi.setSystemTime(Date.UTC(2026, 11, 14, 12));
+
+    expect(getYearMonthNow()).toBe('2026-12');
   });
 });
 

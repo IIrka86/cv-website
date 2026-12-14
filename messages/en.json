@@ -17,5 +17,15 @@
     "title": "{name} · {role}",
     "titleTemplate": "%s · {name}",
     "description": "{name}, {role}: work experience, projects, skills, education and contacts."
+  },
+  "Hero": {
+    "badgeText": "Open to new roles - available now",
+    "greeting": "// Hi, I am",
+    "about": "I build fast, maintainable interfaces for complex products — from real-time dashboards to interactive 2D canvas configurators.",
+    "getInTouch": "Get in touch",
+    "download": "Download",
+    "yearsInFront": "years in frontend",
+    "languages": "languages",
+    "portrait": "Portrait"
   }
 }

@@ -70,6 +70,13 @@
   font-weight: var(--text-mono-xs-weight);
 }
 
+.stat {
+  font-family: var(--font-heading);
+  font-size: var(--text-stat-size);
+  line-height: var(--text-stat-leading);
+  font-weight: var(--text-stat-weight);
+}
+
 .primary {
   color: var(--color-text);
 }
@@ -80,4 +87,8 @@
 
 .muted {
   color: var(--color-text-muted);
+}
+
+.teal {
+  color: var(--color-text-teal);
 }

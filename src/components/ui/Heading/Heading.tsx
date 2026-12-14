@@ -15,7 +15,7 @@ export const HEADING_VARIANTS = [
 export type HeadingVariant = (typeof HEADING_VARIANTS)[number];
 
 export interface HeadingProps extends React.ComponentPropsWithoutRef<'h1'> {
-  as: 'h1' | 'h2' | 'h3' | 'h4';
+  as: 'h1' | 'h2' | 'h3' | 'h4' | 'p';
   variant?: HeadingVariant;
 }
 
