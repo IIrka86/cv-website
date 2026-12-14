@@ -57,6 +57,13 @@
   font-weight: var(--text-stat-weight);
 }
 
+.marquee {
+  font-family: var(--font-heading);
+  font-size: var(--text-marquee-size);
+  line-height: var(--text-marquee-leading);
+  font-weight: var(--text-marquee-weight);
+}
+
 /* Body and mono */
 
 .body-lg {

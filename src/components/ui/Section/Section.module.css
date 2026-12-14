@@ -20,6 +20,10 @@
   );
 }
 
+.marquee {
+  background: var(--color-marquee-bg);
+}
+
 .exp {
   background: var(--color-band-exp);
 }
@@ -51,6 +55,7 @@
  * status, tile and hero colors (not used on dark bands).
  */
 .dark,
+.marquee,
 .contact {
   /* Text */
   --color-text: var(--color-on-dark);

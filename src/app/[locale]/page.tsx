@@ -4,6 +4,7 @@ import { hasLocale } from 'next-intl';
 import { routing } from '@/i18n/routing';
 import { getAlternates } from '@/i18n/alternates';
 import { Hero } from '@/components/sections/Hero';
+import { Marquee } from '@/components/sections/Marquee';
 
 export async function generateMetadata({
   params,
@@ -18,5 +19,10 @@ export async function generateMetadata({
 }
 
 export default async function Home() {
-  return <Hero />;
+  return (
+    <>
+      <Hero />
+      <Marquee />
+    </>
+  );
 }

@@ -11,6 +11,7 @@ export const TYPOGRAPHY_VARIANTS = [
   'heading-sm',
   'heading-xs',
   'stat',
+  'marquee',
   'body-lg',
   'body',
   'body-strong',

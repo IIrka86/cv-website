@@ -5,6 +5,7 @@ import { clsx } from 'clsx';
 export const SECTION_TONES = [
   'default',
   'hero',
+  'marquee',
   'exp',
   'tint',
   'dark',
