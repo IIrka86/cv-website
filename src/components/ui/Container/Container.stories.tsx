@@ -1,6 +1,6 @@
 import { Container } from './Container';
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
-import { Text } from '@/components/ui/Text';
+import { Typography } from '@/components/ui/Typography';
 import { Stack } from '@/components/ui/Stack';
 import { Section } from '@/components/ui/Section';
 
@@ -18,13 +18,13 @@ export const Default: Story = {
     <Section tone="tint">
       <Container {...args}>
         <Stack gap={4}>
-          <Text>
+          <Typography>
             I’m a Full Stack Developer with a strong Frontend focus, building
             fast, scalable, and user-friendly web applications. I enjoy turning
             complex requirements into clean, maintainable solutions that people
             actually enjoy using.
-          </Text>
-          <Text>
+          </Typography>
+          <Typography>
             Over the past 7+ years, I’ve worked across the full development
             lifecycle — from architecting new products and refactoring legacy
             codebases to implementing features and integrating backend services.
@@ -36,7 +36,7 @@ export const Default: Story = {
             working with APIs, data flows, and backend logic. I’ve also mentored
             junior developers, participated in architectural decisions, and
             collaborated closely with design and product teams.
-          </Text>
+          </Typography>
         </Stack>
       </Container>
     </Section>

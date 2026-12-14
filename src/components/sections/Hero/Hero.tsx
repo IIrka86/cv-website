@@ -3,11 +3,10 @@ import Image from 'next/image';
 import portrait from './portrait.webp';
 import { Cluster } from '@/components/ui/Cluster';
 import { Stack } from '@/components/ui/Stack';
-import { Heading } from '@/components/ui/Heading';
+import { Typography } from '@/components/ui/Typography';
 import styles from './Hero.module.css';
 import { Badge } from '@/components/ui/Badge';
 import { Icon } from '@/components/ui/Icon';
-import { Text } from '@/components/ui/Text';
 import { Button } from '@/components/ui/Button';
 import { ButtonLink } from '@/components/ui/ButtonLink';
 import { getExperienceYears, getYearMonthNow } from '@/lib/yearMonth';
@@ -35,28 +34,32 @@ export const Hero = async () => {
           <Badge pulse>{t('badgeText')}</Badge>
           <Cluster className={styles.location} gap={1}>
             <Icon name={'map-pin'} size={'sm'} />
-            <Text variant={'caption'} tone={'muted'}>
+            <Typography variant={'caption'} tone={'muted'}>
               {`${city}, ${country}`}
-            </Text>
+            </Typography>
           </Cluster>
         </Cluster>
         <Stack gap={2}>
-          <Text variant={'mono-md'} tone={'teal'}>
+          <Typography variant={'mono-md'} tone={'teal'}>
             {t('greeting')}
-          </Text>
-          <Heading as="h1" variant={'display-xl'}>
+          </Typography>
+          <Typography as="h1" variant={'display-xl'}>
             {name}
-          </Heading>
-          <Heading as="p" variant={'heading-lg'} className={styles.title}>
+          </Typography>
+          <Typography as="p" variant={'heading-lg'} className={styles.title}>
             {title}
-          </Heading>
-          <Text variant={'mono-sm'} tone={'muted'}>
+          </Typography>
+          <Typography variant={'mono-sm'} tone={'muted'}>
             {profile.heroSkills.join(' · ')}
-          </Text>
+          </Typography>
         </Stack>
-        <Text className={styles.aboutText} variant={'body'} tone={'secondary'}>
+        <Typography
+          className={styles.aboutText}
+          variant={'body'}
+          tone={'secondary'}
+        >
           {t('about')}
-        </Text>
+        </Typography>
         <Cluster gap={3}>
           <ButtonLink href="/#contact" icon={'arrow-right'}>
             {t('getInTouch')}
@@ -67,18 +70,18 @@ export const Hero = async () => {
         </Cluster>
         <Cluster gap={10} className={styles.bottomStat}>
           <Stack gap={3}>
-            <Text variant={'stat'}>{years}</Text>
-            <Text variant={'caption'} tone={'muted'}>
+            <Typography variant={'stat'}>{years}</Typography>
+            <Typography variant={'caption'} tone={'muted'}>
               {t('yearsInFront')}
-            </Text>
+            </Typography>
           </Stack>
           <Stack gap={3}>
-            <Text variant={'stat'}>
+            <Typography variant={'stat'}>
               {languages.map((l) => l.code.toUpperCase()).join(' · ')}
-            </Text>
-            <Text variant={'caption'} tone={'muted'}>
+            </Typography>
+            <Typography variant={'caption'} tone={'muted'}>
               {t('languages')}
-            </Text>
+            </Typography>
           </Stack>
         </Cluster>
       </Stack>

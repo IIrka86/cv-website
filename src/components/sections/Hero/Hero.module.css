@@ -59,10 +59,6 @@
 
 .title {
   color: var(--color-accent);
-  font-family: var(--font-heading);
-  font-size: var(--text-heading-lg-size);
-  line-height: var(--text-heading-lg-leading);
-  font-weight: var(--text-heading-lg-weight);
 }
 
 .aboutText {

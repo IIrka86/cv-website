@@ -63,7 +63,7 @@ src/
     admin/            # admin panel (phase 6)
     login/            # sign-in page (phase 6)
   components/
-    ui/               # UI kit: Button, Heading, Tabs, ...
+    ui/               # UI kit: Button, Typography, Tabs, ...
     sections/         # page sections: Hero, Skills, About, Experience, ...
   content/            # CV data, typed by src/types
   i18n/               # next-intl configuration
@@ -86,10 +86,10 @@ tokens → ui → sections → app (pages)
 A layer imports only from the layers to its left:
 
 - `components/ui` uses design tokens and nothing from `sections` or `app`.
-- `components/sections` compose UI kit components and receive data via props.
-- Pages in `app` read data on the server and pass it down to sections.
+- `components/sections` compose UI kit components and read their own data on the server with `getCv()`.
+- Pages in `app` only list the sections.
 
-Components use semantic tokens only — no raw colors, sizes or durations.
+Components use semantic tokens only — no raw colors or durations; raw px only for layout sizes in sections, never in the UI kit.
 
 ## Pre-commit hook
 

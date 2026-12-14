@@ -1,6 +1,6 @@
 import { VisuallyHidden } from './VisuallyHidden';
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
-import { Text } from '@/components/ui/Text';
+import { Typography } from '@/components/ui/Typography';
 
 const meta = {
   component: VisuallyHidden,
@@ -17,9 +17,9 @@ type Story = StoryObj<typeof meta>;
 // Accessibility panel, as part of the paragraph's text
 export const Default: Story = {
   render: (args) => (
-    <Text>
+    <Typography>
       GitHub
       <VisuallyHidden {...args} />
-    </Text>
+    </Typography>
   ),
 };
