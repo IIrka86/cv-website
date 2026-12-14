@@ -1,13 +1,17 @@
-import { Text, TEXT_TONES, TEXT_VARIANTS } from './Text';
+import {
+  Typography,
+  TYPOGRAPHY_TONES,
+  TYPOGRAPHY_VARIANTS,
+} from './Typography';
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 
 const meta = {
-  component: Text,
+  component: Typography,
   args: {
     as: 'p',
-    children: 'Text',
+    children: 'Typography',
   },
-} satisfies Meta<typeof Text>;
+} satisfies Meta<typeof Typography>;
 
 export default meta;
 
@@ -19,6 +23,14 @@ export const Default: Story = {
   },
 };
 
+export const Heading: Story = {
+  args: {
+    as: 'h2',
+    variant: 'heading-md',
+    children: 'Heading',
+  },
+};
+
 export const AllVariants: Story = {
   argTypes: {
     variant: { control: false },
@@ -26,10 +38,10 @@ export const AllVariants: Story = {
   },
   render: (args) => (
     <div>
-      {TEXT_VARIANTS.map((variant) => (
-        <Text key={variant} {...args} variant={variant}>
+      {TYPOGRAPHY_VARIANTS.map((variant) => (
+        <Typography key={variant} {...args} variant={variant}>
           {variant}
-        </Text>
+        </Typography>
       ))}
     </div>
   ),
@@ -42,10 +54,10 @@ export const AllTones: Story = {
   },
   render: (args) => (
     <div>
-      {TEXT_TONES.map((tone) => (
-        <Text key={tone} {...args} tone={tone}>
+      {TYPOGRAPHY_TONES.map((tone) => (
+        <Typography key={tone} {...args} tone={tone}>
           {tone}
-        </Text>
+        </Typography>
       ))}
     </div>
   ),

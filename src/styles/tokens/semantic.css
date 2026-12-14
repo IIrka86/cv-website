@@ -23,6 +23,8 @@
   --color-text: var(--slate-950);
   --color-text-secondary: var(--slate-850);
   --color-text-muted: var(--slate-650);
+  /* Teal accent text: one value for both themes, on purpose */
+  --color-text-teal: var(--teal-600);
 
   /* Accents and focus */
   /* Design had --teal-600: 4.39:1 on --color-band-tint, below 4.5:1 */

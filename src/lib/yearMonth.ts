@@ -64,6 +64,15 @@ export function toYearMonth(date: Date): YearMonth {
 }
 
 /**
+ * The current month, in UTC. Reading the clock is a side effect, so
+ * components call this instead of `new Date()` in their body
+ * (react-hooks/purity). With static rendering "now" is the build time
+ */
+export function getYearMonthNow(): YearMonth {
+  return toYearMonth(new Date());
+}
+
+/**
  * Months worked from start to end, inclusive: both months count,
  * so Jan 2019 – Feb 2022 is 38 and a single month is 1.
  * Adjacent jobs (…–2022-02, 2022-03–…) then add up without a gap.

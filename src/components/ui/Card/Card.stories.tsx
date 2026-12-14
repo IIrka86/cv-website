@@ -1,7 +1,6 @@
 import { Card, CARD_SURFACES } from './Card';
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
-import { Heading } from '@/components/ui/Heading';
-import { Text } from '@/components/ui/Text';
+import { Typography } from '@/components/ui/Typography';
 import { Stack } from '@/components/ui/Stack';
 import { Section, SECTION_TONES } from '@/components/ui/Section';
 import { Container } from '@/components/ui/Container';
@@ -13,15 +12,15 @@ const meta = {
     surface: 'default',
     children: (
       <>
-        <Heading as={'h3'} variant={'heading-md'}>
+        <Typography as={'h3'} variant={'heading-md'}>
           {"Bachelor's in Computer Science"}
-        </Heading>
-        <Text>
+        </Typography>
+        <Typography>
           Full Stack Developer with a strong Frontend focus, building fast,
           scalable, and user-friendly web applications. I enjoy turning complex
           requirements into clean, maintainable solutions that people actually
           enjoy using.
-        </Text>
+        </Typography>
       </>
     ),
   },
@@ -43,13 +42,15 @@ export const Sunken: Story = {
         <Section tone={tone} key={tone}>
           <Container>
             <Card {...args} surface="sunken">
-              <Heading as={'h2'}>{"Bachelor's in Computer Science"}</Heading>
-              <Text>
+              <Typography as={'h2'} variant={'heading-md'}>
+                {"Bachelor's in Computer Science"}
+              </Typography>
+              <Typography>
                 Full Stack Developer with a strong Frontend focus, building
                 fast, scalable, and user-friendly web applications. I enjoy
                 turning complex requirements into clean, maintainable solutions
                 that people actually enjoy using.
-              </Text>
+              </Typography>
             </Card>
           </Container>
         </Section>
@@ -68,16 +69,18 @@ export const Interactive: Story = {
         <Section tone={tone} key={tone}>
           <Container>
             <Card {...args} interactive>
-              <Heading as={'h2'}>{"Bachelor's in Computer Science"}</Heading>
+              <Typography as={'h2'} variant={'heading-md'}>
+                {"Bachelor's in Computer Science"}
+              </Typography>
               <CardLink href={'https://github.com/IIrka86/cv-website'}>
                 Some Link
               </CardLink>
-              <Text>
+              <Typography>
                 Full Stack Developer with a strong Frontend focus, building
                 fast, scalable, and user-friendly web applications. I enjoy
                 turning complex requirements into clean, maintainable solutions
                 that people actually enjoy using.
-              </Text>
+              </Typography>
             </Card>
           </Container>
         </Section>
@@ -97,25 +100,29 @@ export const Selected: Story = {
           <Container>
             <Stack gap={8}>
               <Card {...args} selected>
-                <Heading as={'h2'}>{"Bachelor's in Computer Science"}</Heading>
-                <Text>
+                <Typography as={'h2'} variant={'heading-md'}>
+                  {"Bachelor's in Computer Science"}
+                </Typography>
+                <Typography>
                   Full Stack Developer with a strong Frontend focus, building
                   fast, scalable, and user-friendly web applications. I enjoy
                   turning complex requirements into clean, maintainable
                   solutions that people actually enjoy using.
-                </Text>
+                </Typography>
               </Card>
               <Card {...args} interactive selected>
-                <Heading as={'h2'}>{"Bachelor's in Computer Science"}</Heading>
+                <Typography as={'h2'} variant={'heading-md'}>
+                  {"Bachelor's in Computer Science"}
+                </Typography>
                 <CardLink href={'https://github.com/IIrka86/cv-website'}>
                   Some Link
                 </CardLink>
-                <Text>
+                <Typography>
                   Full Stack Developer with a strong Frontend focus, building
                   fast, scalable, and user-friendly web applications. I enjoy
                   turning complex requirements into clean, maintainable
                   solutions that people actually enjoy using.
-                </Text>
+                </Typography>
               </Card>
             </Stack>
           </Container>
@@ -137,15 +144,15 @@ export const OnAllBands: Story = {
             <Stack gap={8}>
               {CARD_SURFACES.map((surface) => (
                 <Card key={surface} {...args} surface={surface}>
-                  <Heading as={'h2'} variant={'heading-xl'}>
+                  <Typography as={'h2'} variant={'heading-xl'}>
                     {surface}
-                  </Heading>
-                  <Text>
+                  </Typography>
+                  <Typography>
                     Full Stack Developer with a strong Frontend focus, building
                     fast, scalable, and user-friendly web applications. I enjoy
                     turning complex requirements into clean, maintainable
                     solutions that people actually enjoy using.
-                  </Text>
+                  </Typography>
                 </Card>
               ))}
             </Stack>

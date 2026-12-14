@@ -17,5 +17,14 @@
     "title": "{name} · {role}",
     "titleTemplate": "%s · {name}",
     "description": "{name}, {role}: опыт работы, проекты, навыки, образование и контакты."
+  },
+  "Hero": {
+    "badgeText": "Открыта к предложениям",
+    "greeting": "// Привет, я",
+    "getInTouch": "Связаться",
+    "download": "Скачать",
+    "yearsInFront": "{count, plural, one {год во фронтенде} few {года во фронтенде} many {лет во фронтенде} other {года во фронтенде}}",
+    "languages": "языки",
+    "portrait": "Фотография: {name}"
   }
 }

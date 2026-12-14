@@ -17,5 +17,14 @@
     "title": "{name} · {role}",
     "titleTemplate": "%s · {name}",
     "description": "{name}, {role}: work experience, projects, skills, education and contacts."
+  },
+  "Hero": {
+    "badgeText": "Open to new roles - available now",
+    "greeting": "// Hi, I am",
+    "getInTouch": "Get in touch",
+    "download": "Download",
+    "yearsInFront": "{count, plural, one {year in frontend} other {years in frontend}}",
+    "languages": "languages",
+    "portrait": "Photo of {name}"
   }
 }

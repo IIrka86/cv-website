@@ -17,5 +17,14 @@
     "title": "{name} · {role}",
     "titleTemplate": "%s · {name}",
     "description": "{name}, {role}: doświadczenie zawodowe, projekty, umiejętności, wykształcenie i kontakt."
+  },
+  "Hero": {
+    "badgeText": "Otwarta na propozycje",
+    "greeting": "// Cześć, jestem",
+    "getInTouch": "Skontaktuj się",
+    "download": "Pobierz",
+    "yearsInFront": "{count, plural, one {rok we frontendzie} few {lata we frontendzie} many {lat we frontendzie} other {roku we frontendzie}}",
+    "languages": "języki",
+    "portrait": "Zdjęcie: {name}"
   }
 }

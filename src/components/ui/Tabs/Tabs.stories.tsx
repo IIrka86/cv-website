@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { Stack } from '@/components/ui/Stack';
 import { Section } from '@/components/ui/Section';
 import { Monogram } from '@/components/ui/Monogram';
-import { Heading } from '@/components/ui/Heading';
+import { Typography } from '@/components/ui/Typography';
 
 const TABS = [
   {
@@ -44,9 +44,9 @@ const TABS_NESTED = [
     meta: '2022 - Present',
     content: (
       <Stack>
-        <Heading as={'h4'} id={'header-1'}>
+        <Typography as={'h4'} id={'header-1'} variant={'heading-md'}>
           Projects
-        </Heading>
+        </Typography>
         <Tabs
           labelledBy={'header-1'}
           orientation={'vertical'}
@@ -62,9 +62,9 @@ const TABS_NESTED = [
     content: (
       <Stack>
         {' '}
-        <Heading as={'h4'} id={'header-2'}>
+        <Typography as={'h4'} id={'header-2'} variant={'heading-md'}>
           Projects
-        </Heading>
+        </Typography>
         <Tabs
           labelledBy={'header-2'}
           orientation={'vertical'}
@@ -92,9 +92,9 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = {
   render: (args) => (
     <>
-      <Heading as={'h4'} id={'header'}>
+      <Typography as={'h4'} id={'header'} variant={'heading-md'}>
         Experience
-      </Heading>
+      </Typography>
       <Tabs {...args} />
     </>
   ),
@@ -106,9 +106,9 @@ export const Vertical: Story = {
   },
   render: (args) => (
     <Section tone={'hero'}>
-      <Heading as={'h4'} id={'header'}>
+      <Typography as={'h4'} id={'header'} variant={'heading-md'}>
         Experience
-      </Heading>
+      </Typography>
       <Tabs {...args} orientation={'vertical'} tabs={TABS_MONO} />
     </Section>
   ),
@@ -120,9 +120,9 @@ export const Nested: Story = {
   },
   render: (args) => (
     <Section tone={'hero'}>
-      <Heading as={'h4'} id={'header'}>
+      <Typography as={'h4'} id={'header'} variant={'heading-md'}>
         Experience
-      </Heading>
+      </Typography>
       <Tabs {...args} tabs={TABS_NESTED} />
     </Section>
   ),

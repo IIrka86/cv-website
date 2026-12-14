@@ -29,7 +29,7 @@ Constants live next to what they describe, never in a shared `constants/` folder
 ## Conventions
 
 - Server Components by default; `'use client'` only for state or event handlers
-- No raw colors, sizes or durations in components — semantic tokens only
+- No raw colors or durations in components — semantic tokens only; raw px only for layout sizes in sections, never in the UI kit
 - Conventional Commits; one task per branch: `feat/T1-3-semantic-colors`
 
 Detailed rules live in `.claude/rules/`.

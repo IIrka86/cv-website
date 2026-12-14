@@ -1,6 +1,6 @@
 import { Stack } from './Stack';
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
-import { Text } from '@/components/ui/Text';
+import { Typography } from '@/components/ui/Typography';
 import { SPACE_SCALE } from '@/styles/tokens/space';
 
 const meta = {
@@ -16,8 +16,8 @@ export const Default: Story = {
     gap: 4,
     children: (
       <>
-        <Text variant="mono-md">mono-text</Text>
-        <Text variant="mono-md">mono-text</Text>
+        <Typography variant="mono-md">mono-text</Typography>
+        <Typography variant="mono-md">mono-text</Typography>
       </>
     ),
   },
@@ -29,10 +29,10 @@ export const AllGaps: Story = {
     <Stack gap={8}>
       {SPACE_SCALE.map((gap) => (
         <Stack key={gap} gap={4}>
-          <Text variant="mono-label">gap {gap}</Text>
+          <Typography variant="mono-label">gap {gap}</Typography>
           <Stack {...args} gap={gap}>
-            <Text variant="mono-md">mono-text</Text>
-            <Text variant="mono-md">mono-text</Text>
+            <Typography variant="mono-md">mono-text</Typography>
+            <Typography variant="mono-md">mono-text</Typography>
           </Stack>
         </Stack>
       ))}
